@@ -63,20 +63,27 @@
 
 .brand__mark {
   flex: none;
-  width: 28px;
-  height: 28px;
+  width: 44px;
+  height: 44px;
 }
 
-.brand__bowl {
-  fill: var(--text);
+.brand__tile {
+  fill: #0b0c0e;
+}
+
+.brand__stream {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 5.5;
 }
 
 .brand__them {
-  fill: var(--them);
+  stroke: #9fc4ff;
 }
 
 .brand__you {
-  fill: var(--you);
+  stroke: #ff6a3d;
 }
 
 /* The name set as the instrument's own lettering: wide capitals, far apart. */
